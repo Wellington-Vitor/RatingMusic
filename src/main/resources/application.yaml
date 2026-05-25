@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: RatingMusic
+  datasource:
+    url: jdbc:mariadb://localhost:3306/rating_music
+    username: user
+    password: 123
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MariaDBDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

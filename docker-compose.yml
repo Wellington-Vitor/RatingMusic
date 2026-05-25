@@ -1,0 +1,12 @@
+services:
+  mariadb:
+    image: mariadb:latest
+    container_name: mariadb_RatingMusic
+    restart: unless-stopped
+    environment:
+        MYSQL_ROOT_PASSWORD: root
+        MYSQL_DATABASE: rating_music
+        MYSQL_USER: user
+        MYSQL_PASSWORD: 123
+    ports:
+        - "3306:3306"
